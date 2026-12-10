@@ -5,6 +5,7 @@
 #else, __name__ is a default variable that takes the name of the file being run
 #read students.csv, then grades.py, then storage.py, then main.py
 #extra files like pycache and venv, automatically created, were put in .gitignore
+#README.md can be made in vscode and pushed to github or made in github and pulled to vscode 
 
 from grades import average, letter
 from storage import load_data_students
