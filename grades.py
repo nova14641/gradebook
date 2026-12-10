@@ -12,3 +12,6 @@ def letter(avg):
         return 'C'
     else:
         return 'F'
+
+def weightsfunction():
+    return 3
